@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory Activity</title>
+    <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="left">
+            <h1>Student Information</h1>
+            <div id="studentInfo"></div>
+        </aside>
+
+        <section class="right">
+            <div class="card">
+                <h2>Simple Calculator</h2>
+                <input type="number" id="num1" placeholder="Enter first number">
+                <input type="number" id="num2" placeholder="Enter second number">
+                <button onclick="calculate()">Calculate</button>
+                <button onclick="clearCalc()" class="clear-btn">Clear</button>
+                <div id="calcResult"></div>
+            </div>
+
+           <div class="card">
+                <h2>Print Numbers in Reverse</h2>
+                <button onclick="printReverse()">Print Reverse</button>
+                <div id="reverseResult" class="print"></div>
+            </div>
+
+            <div class="card">
+                <h2>Mini Grading System</h2>
+                <input type="number" id="grade" placeholder="Enter grade">
+                <button onclick="gradeIt()">Get Grade</button>
+                <button onclick="clearGrade()" class="clear-btn">Clear</button>
+                <div id="gradeResult"></div>
+                <div class="box">
+                        <h3> STI Grading System:</h3>
+                        <main>
+                        <div>
+                        <p>97.50 - 100% (1.00) Excellent</p>
+                        <p>94.50 - 97.49% (1.25) Very Good</p>
+                        <p>91.50 - 94.49% (1.50) Very Good</p>
+                        <p>86.50 - 91.49% (1.75) Very Good</p>
+                        <p>81.50 - 86.49% (2.00) Satisfactory</p>
+                        </div>
+
+                        <div>
+                        <p>76.00 - 81.49% (2.25) Satisfactory</p>
+                        <p>70.50 - 75.99% (2.50) Satisfactory</p>
+                        <p>65.00 - 70.49% (2.75) Fair</p>
+                        <p>59.50 - 64.99% (3.00) Fair</p>
+                        <p>59.49% and below (1.00) Failed</p>
+                        </div>
+                        </main>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="lab.js"></script>
+</body>
+</html>

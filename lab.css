@@ -1,0 +1,138 @@
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1;
+}
+
+/* STUDENT INFORMATION */
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 10px;
+    align-items: start;
+}
+
+.layout h1{
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #222222;
+    line-height: 2;
+}
+
+.left {
+    border-right: 2px solid #b6b6b6;
+    height: 100%;
+    padding-right: 20px;
+}
+
+/* SIMPLE CALCULATOR-PRINT-GRADE*/
+
+.right {
+    display: grid;
+    gap: 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #222222;
+}
+
+h2 {
+    font-size: 1.5em;
+    font-weight: 300;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #444444;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 1em;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #f0f0f0;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+.print {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    font-weight: 300;
+}
+
+h3{
+    color: #222222;
+}
+
+p {
+    display: block;
+    color:#222222;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+.box {
+    border: 2px solid #969696;
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 16px;
+}
+
+.box div{
+    margin-left: 20px;
+}
+
+.box h3{
+    text-align: center;
+}
+
+
+.box main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.box p {
+    margin: 8px 0;
+    font-size: 1em;
+    line-height: 1.4;
+    color: #333;
+}
+
+.clear-btn{
+    background-color: #ffebee;
+    border-color: #ffcdd2;
+}
+
+.clear-btn:hover{
+    background-color: #ffcdd2;
+}
